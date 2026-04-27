@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Healthy Recipe Finder</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#f5f2ed] font-[DM_Sans,sans-serif] max-w-3xl mx-auto px-4">
+  <header class="flex items-center justify-between py-5">
+    <nav class="flex items-center gap-7 text-sm text-[#3a3a3a]">
+    <nav class="flex items-center gap-2 bg-white px-6 py-3 rounded-xl shadow-sm">
+    <div class="flex items-center gap-2">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+        <circle cx="14" cy="14" r="14" fill="#1e3a2f"/>
+        <path d="M9 19c2-4 7-9 10-10-1 3-6 8-10 10z" fill="#7ec8a4"/>
+        <circle cx="16" cy="10" r="3" fill="#e8635a" opacity=".7"/>
+      </svg>
+      <span class="font-semibold text-[#1e3a2f] text-sm tracking-wide">Healthy Recipe Finder</span>
+    </div>
+  <ul class="nav-link relative">
+    <button class="flex items-center gap-1 px-4 py-2 font-semibold text-sm text-[#1e3a2f] hover:bg-[#f0f4f2] rounded-lg transition-colors">
+      HOME
+      <svg class="w-3 h-3 opacity-50" viewBox="0 0 10 6" fill="none">
+        <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <div class="link-dropdown hidden absolute top-full left-0 mt-1 bg-white border border-gray-100 rounded-xl shadow-lg py-1 w-48 z-10">
+      <li class="list-none px-4 py-2 text-sm text-gray-700 hover:bg-[#f5f2ed] cursor-pointer rounded-lg mx-1 transition-colors">Home extension 1</li>
+      <li class="list-none px-4 py-2 text-sm text-gray-700 hover:bg-[#f5f2ed] cursor-pointer rounded-lg mx-1 transition-colors">Home extension 2</li>
+      <li class="list-none px-4 py-2 text-sm text-gray-700 hover:bg-[#f5f2ed] cursor-pointer rounded-lg mx-1 transition-colors">Home extension 3</li>
+    </div>
+  </ul>
+
+  <ul class="nav-link relative">
+    <button class="flex items-center gap-1 px-4 py-2 font-semibold text-sm text-[#1e3a2f] hover:bg-[#f0f4f2] rounded-lg transition-colors">
+      ABOUT
+      <svg class="w-3 h-3 opacity-50" viewBox="0 0 10 6" fill="none">
+        <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <div class="link-dropdown hidden absolute top-full left-0 mt-1 bg-white border border-gray-100 rounded-xl shadow-lg py-1 w-48 z-10">
+      <li class="list-none px-4 py-2 text-sm text-gray-700 hover:bg-[#f5f2ed] cursor-pointer rounded-lg mx-1 transition-colors">About extension 1</li>
+      <li class="list-none px-4 py-2 text-sm text-gray-700 hover:bg-[#f5f2ed] cursor-pointer rounded-lg mx-1 transition-colors">About extension 2</li>
+      <li class="list-none px-4 py-2 text-sm text-gray-700 hover:bg-[#f5f2ed] cursor-pointer rounded-lg mx-1 transition-colors">About extension 3</li>
+    </div>
+  </ul>
+
+  <ul class="nav-link relative">
+    <button class="flex items-center gap-1 px-4 py-2 font-semibold text-sm text-[#1e3a2f] hover:bg-[#f0f4f2] rounded-lg transition-colors">
+      RECIPES
+      <svg class="w-3 h-3 opacity-50" viewBox="0 0 10 6" fill="none">
+        <path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <div class="link-dropdown hidden absolute top-full left-0 mt-1 bg-white border border-gray-100 rounded-xl shadow-lg py-1 w-48 z-10">
+      <li class="list-none px-4 py-2 text-sm text-gray-700 hover:bg-[#f5f2ed] cursor-pointer rounded-lg mx-1 transition-colors">Recipes extension 1</li>
+      <li class="list-none px-4 py-2 text-sm text-gray-700 hover:bg-[#f5f2ed] cursor-pointer rounded-lg mx-1 transition-colors">Recipes extension 2</li>
+      <li class="list-none px-4 py-2 text-sm text-gray-700 hover:bg-[#f5f2ed] cursor-pointer rounded-lg mx-1 transition-colors">Recipes extension 3</li>
+    </div>
+  </ul>
+  <a href="#" class="bg-[#1e3a2f] text-white text-sm px-5 py-2 rounded-full font-medium hover:bg-[#2d5442] transition-colors">Browse recipes</a>
+</nav>
+  </header>
+
+  <section class="text-center pt-10 pb-6">
+    <h1 class="text-5xl font-black text-[#1e3a2f] mb-4 leading-tight">
+      Healthy meals,<br/>zero fuss
+    </h1>
+    <p class="text-[#5a5a5a] text-base max-w-sm mx-auto mb-7 leading-relaxed">
+      Discover eight quick, whole-food recipes that you can cook tonight<br/>
+      —no processed junk, no guesswork.
+    </p>
+    <a href="#" class="inline-block bg-[#1e3a2f] text-white px-8 py-3 rounded-full font-medium hover:bg-[#2d5442] transition-colors text-sm">
+      Start exploring
+    </a>
+  </section>
+
+  <div class="my-8 rounded-2xl overflow-hidden">
+    <img
+      src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=900&q=80"
+      alt="Person cooking healthy food in a bright kitchen"
+      class="w-full h-80 object-cover object-top"
+    />
+  </div>
+
+  <section class="py-14 text-center">
+    <h2 class="text-3xl font-bold text-[#1e3a2f] mb-12">What you'll get</h2>
+    <div class="grid grid-cols-3 gap-8 text-left">
+      <div>
+        <div class="w-13 h-13 rounded-2xl bg-[#fce8d8] flex items-center justify-center text-2xl mb-4">🥦</div>
+        <h3 class="font-bold text-[#1e3a2f] text-lg mb-2">Whole-food recipes</h3>
+        <p class="text-[#6a6a6a] text-sm leading-relaxed">Each dish uses everyday, unprocessed ingredients.</p>
+      </div>
+      <div>
+        <div class="w-13 h-13 rounded-2xl bg-[#dff0e8] flex items-center justify-center text-2xl mb-4">⚡</div>
+        <h3 class="font-bold text-[#1e3a2f] text-lg mb-2">Minimum fuss</h3>
+        <p class="text-[#6a6a6a] text-sm leading-relaxed">All recipes are designed to make eating healthy quick and easy.</p>
+      </div>
+      <div>
+        <div class="w-13 h-13 rounded-2xl bg-[#e8eaf8] flex items-center justify-center text-2xl mb-4">🔍</div>
+        <h3 class="font-bold text-[#1e3a2f] text-lg mb-2">Search in seconds</h3>
+        <p class="text-[#6a6a6a] text-sm leading-relaxed">Filter by name or ingredient and jump straight to the recipe you need.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10 grid grid-cols-2 gap-12 items-center">
+    <div>
+      <h2 class="text-3xl font-bold text-[#1e3a2f] mb-5 leading-tight">Built for real life</h2>
+      <p class="text-[#5a5a5a] text-sm leading-relaxed mb-4">
+        Cooking shouldn't be complicated. These recipes come in under
+        <span class="font-semibold text-[#1e3a2f] underline decoration-[#e8a87c] decoration-2 underline-offset-2">30 minutes</span>
+        of active time, fit busy schedules, and taste good enough to repeat.
+      </p>
+      <p class="text-[#5a5a5a] text-sm leading-relaxed">
+        Whether you're new to the kitchen or just need fresh ideas, we've got you covered.
+      </p>
+    </div>
+    <div class="rounded-2xl overflow-hidden h-60">
+      <img
+        src="https://images.unsplash.com/photo-1543353071-873f17a7a088?w=700&q=80"
+        alt="Hands chopping fresh greens on a wooden board"
+        class="w-full h-full object-cover"
+      />
+    </div>
+  </section>
+
+  <section class="bg-[#eef0e8] rounded-2xl text-center py-16 px-8 my-12 relative overflow-hidden">
+    <span class="absolute left-10 bottom-4 text-7xl opacity-60 select-none -rotate-12 text-[#e8a87c]">🍴</span>
+    <svg class="absolute right-14 bottom-8 w-20 h-14" viewBox="0 0 80 60" fill="none">
+      <path d="M5 50 Q20 5 40 30 Q60 55 75 10" stroke="#3dbfa0" stroke-width="4" stroke-linecap="round" fill="none"/>
+    </svg>
+    <h2 class="text-3xl font-bold text-[#1e3a2f] mb-3 relative z-10">Ready to cook smarter?</h2>
+    <p class="text-[#5a5a5a] text-sm mb-7 relative z-10">
+      Hit the button, pick a recipe, and get dinner on the table—fast.
+    </p>
+    <a href="#" class="inline-block bg-[#1e3a2f] text-white px-8 py-3 rounded-full font-medium hover:bg-[#2d5442] transition-colors text-sm relative z-10">
+      Browse recipes
+    </a>
+  </section>
+
+  <footer class="flex items-center justify-between py-6 text-xs text-[#8a8a8a] border-t border-[#e0dbd3]">
+    <span>Made with ❤️ and 🌿</span>
+    <div class="flex gap-4">
+      <a href="#" aria-label="Instagram" class="hover:text-[#1e3a2f] transition-colors">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
+      <a href="#" aria-label="X" class="hover:text-[#1e3a2f] transition-colors">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+      </a>
+      <a href="#" aria-label="TikTok" class="hover:text-[#1e3a2f] transition-colors">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.03a8.16 8.16 0 004.77 1.52V7.11a4.85 4.85 0 01-1-.42z"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+ <script>
+   const navLinks = document.querySelectorAll(".nav-link");
+
+  for (let i = 0; i < navLinks.length; i++) {
+    const btn = navLinks[i].querySelector("button");
+    btn.addEventListener("click", function () {
+      navLinks.forEach((link, j) => {
+        if (j !== i) link.querySelector(".link-dropdown").classList.add("hidden");
+      });
+      navLinks[i].querySelector(".link-dropdown").classList.toggle("hidden");
+    });
+  }
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest(".nav-link")) {
+      navLinks.forEach(link => link.querySelector(".link-dropdown").classList.add("hidden"));
+    }
+  });
+      
+ </script>
+</body>
+</html>
